@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Business</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+/* Navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    position: sticky;
+    top: 0;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(10px);
+}
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+}
+
+/* Hero */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(to right, #0f172a, #1e293b);
+}
+.hero h1 {
+    font-size: 50px;
+}
+.hero span {
+    color: #38bdf8;
+}
+.hero button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    background: #38bdf8;
+    color: black;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Services */
+.services {
+    padding: 80px 20px;
+    text-align: center;
+}
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.card {
+    background: rgba(255,255,255,0.05);
+    margin: 15px;
+    padding: 25px;
+    width: 250px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+.card:hover {
+    transform: translateY(-10px);
+    background: rgba(255,255,255,0.1);
+}
+
+/* About */
+.about {
+    padding: 60px;
+    text-align: center;
+}
+
+/* Contact */
+.contact {
+    padding: 60px;
+    text-align: center;
+}
+input, textarea {
+    width: 80%;
+    padding: 12px;
+    margin: 10px;
+    border-radius: 5px;
+    border: none;
+}
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #38bdf8;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    padding: 20px;
+    text-align: center;
+    background: black;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>MyBrand</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>We Build <span>Modern Business</span></h1>
+        <p>Premium solutions for your company growth</p>
+        <button>Start Now</button>
+    </div>
+</section>
+
+<section class="services">
+    <h2>Our Services</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>High quality modern websites</p>
+        </div>
+        <div class="card">
+            <h3>Marketing</h3>
+            <p>Boost your business reach</p>
+        </div>
+        <div class="card">
+            <h3>UI/UX Design</h3>
+            <p>Creative and user-friendly design</p>
+        </div>
+    </div>
+</section>
+
+<section class="about">
+    <h2>About Us</h2>
+    <p>We help brands grow with premium digital solutions.</p>
+</section>
+
+<section class="contact">
+    <h2>Contact Us</h2>
+    <input type="text" placeholder="Your Name"><br>
+    <input type="email" placeholder="Your Email"><br>
+    <textarea placeholder="Message"></textarea><br>
+    <button>Send</button>
+</section>
+
+<footer>
+    <p>© 2026 MyBrand. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
